@@ -2,7 +2,7 @@
 
 Estudante de **Full Stack** com foco em **dados**.
 
-## 🔭 No momento
+## 🔭 Foco agora
 - 🗄️ Modelagem e consultas em **MySQL**, com o projeto [barbearia-mysql](https://github.com/im4851179-bit/barbearia-mysql)
 - 📊 Aprendendo **Power BI**
 - 🐍 Explorando **Python**, **JavaScript**, **TypeScript** e **React**
